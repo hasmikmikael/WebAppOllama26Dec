@@ -1,0 +1,14 @@
+@WebAppOllama26Dec_HostAddress = https://localhost:7234/api
+
+GET {{WebAppOllama26Dec_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+POST {{WebAppOllama26Dec_HostAddress}}/chat/global
+Accept: application/json
+Content-Type: application/json
+Accept-Content: application/json
+{
+  "Question": "What is azure?",
+  "ConversationId": "101"
+}
